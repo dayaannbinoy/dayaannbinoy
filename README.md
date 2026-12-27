@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Daya 👋
 
-<!--
-**dayaannbinoy/dayaannbinoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year B.Tech CSE (AI & ML) student at CHRIST University, Bengaluru, doing Honours in Data Analytics.
 
-Here are some ideas to get you started:
+I like to explore, learn and communicate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects I've worked on (with my team)
+- **Crop Disease Analysis:** a web app that identifies rice leaf diseases from photos
+- **Diabetes Risk Prediction:** a comparison of four machine learning models
+
+## Beyond class
+- Member of the university choir
+- Volunteer at school and college events
+
